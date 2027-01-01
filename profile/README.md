@@ -1,10 +1,8 @@
-# FloatStage
+# About FloatStage
 
-Multi-screen spatial workspace and privacy desk for macOS and AR glasses.  
-面向 macOS 与 AR 眼镜的空间多屏与隐私工作台。
+Multi-screen spatial workspace and privacy desk for macOS and AR glasses. FloatStage is a native macOS app (Apple silicon, macOS 14.0+) that turns USB-C AR glasses into a steady multi-display or curved spatial workspace with built-in privacy mode. Tested on RayNeo GT; other models are pending compatibility validation.
 
-FloatStage is a native macOS app (Apple silicon, macOS 14.0+) that turns USB-C AR glasses into a steady multi-display or curved spatial workspace with built-in privacy mode.  
-FloatStage 是一款原生 macOS 应用（Apple 芯片，macOS 14.0 及以上），可将 USB-C AR 眼镜变为稳定的空间多屏或曲面工作台，并内置一键隐私模式。
+面向 macOS 与 AR 眼镜的空间多屏与隐私工作台。FloatStage 是一款原生 macOS 应用（Apple 芯片，macOS 14.0 及以上），可将 USB-C AR 眼镜变为稳定的空间多屏或曲面工作台，并内置一键隐私模式。已在 RayNeo GT 真机验证；其他型号待适配验证。
 
 ## Links / 相关链接
 
